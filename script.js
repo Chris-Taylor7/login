@@ -114,9 +114,7 @@ function validateForm() {
     }
 }
 
-form.addEventListener('submit', (e) => {
-    e.preventDefault(); // Prevent page refresh
-    
+form.addEventListener('submit', (e) => {    
     if (isEmailValid && isPasswordValid) {
         alert("Login Successful! (Redirecting...)");
         // Here you would normally send data to your server
