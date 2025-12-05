@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for the style -->
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="box">
+    <form id="login-form">
+        <!-- EMAIL INPUT -->
+        <div class="input-wrapper">
+            <input id="email" type="email" class="input_field" placeholder="your@email.com" autocomplete="off">
+            <label for="email" class="input_label">Email Address</label>
+        </div>
+
+        <!-- PASSWORD INPUT -->
+        <div class="input-wrapper">
+            <input id="password" type="password" class="input_field" placeholder="Your Password">
+            <label for="password" class="input_label">Password</label>
+            <img alt="Eye Icon" title="Eye Icon" src="assets/eye.png" class="input_icon">
+        </div>
+
+        <!-- STRENGTH METER -->
+        <div class="password-strength">
+            <div class="progress">
+                <div id="password-strength" class="progress-bar" role="progressbar" style="width: 0%;"></div>
+            </div>
+
+            <ul class="password-strength-items">
+                <li class="rule-case">
+                   <img src="assets/uncheck.png" alt="status"> Lowercase & Uppercase
+                </li>
+                <li class="rule-number">
+                    <img src="assets/uncheck.png" alt="status"> Includes a number
+                </li>
+                <li class="rule-special">
+                    <img src="assets/uncheck.png" alt="status"> Special Character (ex. !@$%*)
+                </li>
+                <li class="rule-length">
+                    <img src="assets/uncheck.png" alt="status"> At least 8 characters long
+                </li>
+            </ul>
+        </div>
+
+        <!-- SUBMIT BUTTON -->
+        <button type="submit" class="submit-btn" id="submit-btn" disabled>Sign In</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

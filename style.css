@@ -1,0 +1,183 @@
+:root {
+    --bg: #d6d5dd;
+    --primary: #6439ee;
+    --secondary: #6F7E8C;
+    --hover: #F5F5F5;
+    --text: #3c3c3c;
+    --white: #fff;
+    --box-border: #c7c7c7;
+    --danger: #f83718;
+    --warning: #f6c81b;
+    --success: #35cdaf;
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Mulish', Arial, Helvetica;
+    font-size: 14px;
+    background: var(--bg);
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+
+.box {
+    background: var(--white);
+    padding: 2rem 1.5rem;
+    border-radius: 0.65rem;
+    max-width: 22rem;
+    width: 100%;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 4px;
+    border: 0.5px solid var(--box-border);
+}
+
+.input-wrapper {
+    position: relative;
+    padding: 1rem 0 0;
+    margin-bottom: 1.5rem;
+}
+
+.input_field {
+    border: 0;
+    border-bottom: 2px solid var(--secondary);
+    outline: 0;
+    font-size: 1rem;
+    color: var(--text);
+    padding: 0.25rem 0;
+    padding-right: 2rem;
+    width: 100%;
+    background: transparent;
+    transition: border-color 0.2s;
+}
+
+/* Visual cue for invalid inputs */
+.input_field.input-error {
+    border-bottom-color: var(--danger);
+}
+
+.input_field::placeholder {
+    color: transparent;
+}
+
+.input_field:placeholder-shown ~ .input_label {
+    font-size: 1rem;
+    cursor: text;
+    color: var(--secondary);
+    top: 1.25rem;
+}
+
+label,
+.input_field:focus ~ .input_label {
+    position: absolute;
+    top: -0.5rem;
+    display: block;
+    font-size: 0.75rem;
+    left: 0;
+    color: var(--secondary);
+    transition: 0.3s;
+}
+
+.input_field:focus ~ .input_label {
+    color: var(--primary);
+}
+
+.input_field:focus {
+    border-bottom: 2px solid var(--primary);
+}
+
+.input_icon {
+    position: absolute;
+    top: 1.5rem; 
+    right: 0;
+    width: 1.5rem;
+    height: 1.75rem;
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.password-strength {
+    display: flex;
+    gap: 0.5rem;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.password-strength-items {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    gap: 0.5rem;
+}
+
+.password-strength-items li {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--text);
+}
+
+.password-strength-items li img {
+    width: 1rem;
+    height: 1rem;
+}
+
+.progress {
+    height: 0.35rem; 
+    width: 100%;
+    background: #f1f1f1;
+    border-radius: 0.25rem;
+    margin: 0.5rem 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 0.25rem;
+    transition: width 0.3s ease-in-out, background-color 0.3s ease-in-out; 
+    width: 0%;
+}
+
+.progress-bar-danger {
+    background-color: var(--danger);
+}
+
+.progress-bar-warning {
+    background-color: var(--warning);
+}
+
+.progress-bar-success {
+    background-color: var(--success);
+}
+
+/* SUBMIT BUTTON STYLES */
+.submit-btn {
+    width: 100%;
+    padding: 0.85rem;
+    border: none;
+    border-radius: 0.25rem;
+    background-color: var(--primary);
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s, background-color 0.2s;
+    font-family: 'Mulish', sans-serif;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+
+/* Disabled state */
+.submit-btn:disabled {
+    background-color: var(--secondary);
+    cursor: not-allowed;
+    opacity: 0.5;
+}
